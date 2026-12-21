@@ -21,11 +21,11 @@
     "ion-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1788810964,
-        "narHash": "sha256-jvBBeaQvTBBCgiXv375TTI8SJKMSFIX1vrYGUju/5Y8=",
+        "lastModified": 1789813447,
+        "narHash": "sha256-ziladJBfD6aUBRghKskIEC+CJx+SsC+8thbnrDA1HJo=",
         "ref": "master",
-        "rev": "e9b3ca48b7ab6444498d5c3aa902d471ce29f759",
-        "revCount": 2217,
+        "rev": "18a62a16329a59a4a12a542f4211eb1ecad83a91",
+        "revCount": 2218,
         "type": "git",
         "url": "https://gitlab.redox-os.org/redox-os/ion.git"
       },
@@ -37,11 +37,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796961681,
-        "narHash": "sha256-qKfKNbrQdLlr6oLhAnLBy0DauTxLahtUDAolnDLX+2s=",
+        "lastModified": 1797783218,
+        "narHash": "sha256-H5FnbjfEJTvkQucHt5CnEaFY4FJnNf8LvGdkVTjKRNI=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "d80303f81960ce9fb2a936d5346dc2d84b847b6f",
+        "rev": "9412c2842aee838d1bcee360844529da829c1c21",
         "type": "github"
       },
       "original": {
